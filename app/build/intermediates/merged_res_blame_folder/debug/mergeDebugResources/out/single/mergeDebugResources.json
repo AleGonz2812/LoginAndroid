@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.loginandroid.app-debug-32:/drawable_ic_lock.xml.flat",
+        "source": "com.loginandroid.app-main-34:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.loginandroid.app-debug-32:/drawable_ic_person.xml.flat",
+        "source": "com.loginandroid.app-main-34:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.loginandroid.app-debug-32:/drawable_ic_logo.xml.flat",
+        "source": "com.loginandroid.app-main-34:/drawable/ic_logo.xml"
+    },
+    {
+        "merged": "com.loginandroid.app-debug-32:/layout_activity_login.xml.flat",
+        "source": "com.loginandroid.app-main-34:/layout/activity_login.xml"
+    }
+]

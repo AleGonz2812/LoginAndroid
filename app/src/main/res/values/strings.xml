@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">LoginAndroid</string>
+    <string name="logo_description">Logo de la aplicación</string>
+    <string name="hint_login">Usuario / Email</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="btn_login">Inicio de sesión</string>
+    <string name="error_empty_login">Introduce tu usuario o email</string>
+    <string name="error_empty_password">Introduce tu contraseña</string>
+    <string name="login_success">Inicio de sesión correcto</string>
+</resources>
+

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#42A5F5</color>
+    <color name="black">#000000</color>
+    <color name="grey_light">#F5F5F5</color>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">LoginAndroid</string>
+    <string name="btn_login">Inicio de sesión</string>
+    <string name="error_empty_login">Introduce tu usuario o email</string>
+    <string name="error_empty_password">Introduce tu contraseña</string>
+    <string name="hint_login">Usuario / Email</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="login_success">Inicio de sesión correcto</string>
+    <string name="logo_description">Logo de la aplicación</string>
+    <style name="Theme.LoginAndroid" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+    </style>
+</resources>

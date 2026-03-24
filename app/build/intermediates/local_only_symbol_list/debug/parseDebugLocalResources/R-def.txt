@@ -1,0 +1,27 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color black
+color grey_light
+color primary
+color primary_dark
+color white
+drawable ic_lock
+drawable ic_logo
+drawable ic_person
+id btnLogin
+id etLogin
+id etPassword
+id ivLogo
+id tilLogin
+id tilPassword
+layout activity_login
+string app_name
+string btn_login
+string error_empty_login
+string error_empty_password
+string hint_login
+string hint_password
+string login_success
+string logo_description
+style Theme.LoginAndroid
