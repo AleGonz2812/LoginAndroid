@@ -1,0 +1,35 @@
+com.loginandroid.app-emoji2-views-helper-1.3.0-0 C:\Users\robeb_e\.gradle\caches\8.9\transforms\040c7ff27eb540a59c202f10e6828075\transformed\emoji2-views-helper-1.3.0\res
+com.loginandroid.app-constraintlayout-2.2.1-1 C:\Users\robeb_e\.gradle\caches\8.9\transforms\139e9fd8327dcd941f91416a5db399a8\transformed\constraintlayout-2.2.1\res
+com.loginandroid.app-coordinatorlayout-1.1.0-2 C:\Users\robeb_e\.gradle\caches\8.9\transforms\1d41b3c84bb6a6f7ee8fb00ac7883f0f\transformed\coordinatorlayout-1.1.0\res
+com.loginandroid.app-material-1.12.0-3 C:\Users\robeb_e\.gradle\caches\8.9\transforms\2307ebd5e8fe4224f8cfc6a2de1ff5e6\transformed\material-1.12.0\res
+com.loginandroid.app-lifecycle-viewmodel-savedstate-2.6.2-4 C:\Users\robeb_e\.gradle\caches\8.9\transforms\46a179268c221a2e3fc750ddbeb4be44\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+com.loginandroid.app-tracing-1.2.0-5 C:\Users\robeb_e\.gradle\caches\8.9\transforms\49af6904fbf9da5b7ddaa79d82760842\transformed\tracing-1.2.0\res
+com.loginandroid.app-lifecycle-livedata-2.6.2-6 C:\Users\robeb_e\.gradle\caches\8.9\transforms\508751cdc2c9b46111032db9318b27cd\transformed\lifecycle-livedata-2.6.2\res
+com.loginandroid.app-lifecycle-livedata-core-2.6.2-7 C:\Users\robeb_e\.gradle\caches\8.9\transforms\68c0137ce461d69d47bdfe6b06a87828\transformed\lifecycle-livedata-core-2.6.2\res
+com.loginandroid.app-drawerlayout-1.1.1-8 C:\Users\robeb_e\.gradle\caches\8.9\transforms\6ceb8865a0425c391900e5eba2e00293\transformed\drawerlayout-1.1.1\res
+com.loginandroid.app-cardview-1.0.0-9 C:\Users\robeb_e\.gradle\caches\8.9\transforms\764722d38703b587de00c519e74c2808\transformed\cardview-1.0.0\res
+com.loginandroid.app-startup-runtime-1.1.1-10 C:\Users\robeb_e\.gradle\caches\8.9\transforms\7dce3432aff28dd69d32a59af0d74e43\transformed\startup-runtime-1.1.1\res
+com.loginandroid.app-activity-1.8.0-11 C:\Users\robeb_e\.gradle\caches\8.9\transforms\88b7735527ca2ae5a095ab800d036886\transformed\activity-1.8.0\res
+com.loginandroid.app-viewpager2-1.0.0-12 C:\Users\robeb_e\.gradle\caches\8.9\transforms\88ef2312f264ca55f689c20dbd77482e\transformed\viewpager2-1.0.0\res
+com.loginandroid.app-appcompat-1.7.0-13 C:\Users\robeb_e\.gradle\caches\8.9\transforms\8c14a7230b7af2ef5507958dc97d22e3\transformed\appcompat-1.7.0\res
+com.loginandroid.app-fragment-1.5.4-14 C:\Users\robeb_e\.gradle\caches\8.9\transforms\8d650555eecd160eba5de724745b6a51\transformed\fragment-1.5.4\res
+com.loginandroid.app-core-ktx-1.15.0-15 C:\Users\robeb_e\.gradle\caches\8.9\transforms\8f5d895b136004084fa5d02b7bf3e6b0\transformed\core-ktx-1.15.0\res
+com.loginandroid.app-core-1.15.0-16 C:\Users\robeb_e\.gradle\caches\8.9\transforms\9365eff3f820a04986f005c107848add\transformed\core-1.15.0\res
+com.loginandroid.app-recyclerview-1.1.0-17 C:\Users\robeb_e\.gradle\caches\8.9\transforms\970589788f5acc7f5bbf73b4ca6955c7\transformed\recyclerview-1.1.0\res
+com.loginandroid.app-profileinstaller-1.4.0-18 C:\Users\robeb_e\.gradle\caches\8.9\transforms\a793ad6b58bec71ae70e03120ab2c612\transformed\profileinstaller-1.4.0\res
+com.loginandroid.app-transition-1.5.0-19 C:\Users\robeb_e\.gradle\caches\8.9\transforms\b86b5490a42d82e5b614405f10b87f72\transformed\transition-1.5.0\res
+com.loginandroid.app-lifecycle-runtime-2.6.2-20 C:\Users\robeb_e\.gradle\caches\8.9\transforms\b9c651e8a602920db0d9b0e9cef20147\transformed\lifecycle-runtime-2.6.2\res
+com.loginandroid.app-core-runtime-2.2.0-21 C:\Users\robeb_e\.gradle\caches\8.9\transforms\d5e1035c962972063319ac74d8f42d10\transformed\core-runtime-2.2.0\res
+com.loginandroid.app-lifecycle-process-2.6.2-22 C:\Users\robeb_e\.gradle\caches\8.9\transforms\d9ff9c41f3bc407a7876efd5ca0de98d\transformed\lifecycle-process-2.6.2\res
+com.loginandroid.app-lifecycle-viewmodel-2.6.2-23 C:\Users\robeb_e\.gradle\caches\8.9\transforms\dcca512caf638eace0fdd1702473d6de\transformed\lifecycle-viewmodel-2.6.2\res
+com.loginandroid.app-annotation-experimental-1.4.1-24 C:\Users\robeb_e\.gradle\caches\8.9\transforms\e1ee35b77e03796ccfd2f2a80c91218a\transformed\annotation-experimental-1.4.1\res
+com.loginandroid.app-emoji2-1.3.0-25 C:\Users\robeb_e\.gradle\caches\8.9\transforms\e6b37fbfcfad4f3c7c47bb7822e80ac7\transformed\emoji2-1.3.0\res
+com.loginandroid.app-savedstate-1.2.1-26 C:\Users\robeb_e\.gradle\caches\8.9\transforms\ee6636082dc34154a53ce7d2ef52e503\transformed\savedstate-1.2.1\res
+com.loginandroid.app-appcompat-resources-1.7.0-27 C:\Users\robeb_e\.gradle\caches\8.9\transforms\ff10b0409ee8c7e69bff4f7bf45afa47\transformed\appcompat-resources-1.7.0\res
+com.loginandroid.app-pngs-28 C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build\generated\res\pngs\release
+com.loginandroid.app-resValues-29 C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build\generated\res\resValues\release
+com.loginandroid.app-packageReleaseResources-30 C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.loginandroid.app-packageReleaseResources-31 C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.loginandroid.app-release-32 C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.loginandroid.app-main-33 C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res
+com.loginandroid.app-release-34 C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\release\res

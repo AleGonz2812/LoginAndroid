@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml:2:1-24:12
-INJECTED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml:2:1-24:12
-INJECTED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml:2:1-24:12
-INJECTED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml:2:1-24:12
+ADDED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml:2:1-28:12
+INJECTED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml:2:1-28:12
+INJECTED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml:2:1-28:12
+INJECTED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml:2:1-28:12
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\robeb_e\.gradle\caches\8.9\transforms\2307ebd5e8fe4224f8cfc6a2de1ff5e6\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\robeb_e\.gradle\caches\8.9\transforms\139e9fd8327dcd941f91416a5db399a8\transformed\constraintlayout-2.2.1\AndroidManifest.xml:2:1-9:12
 MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\robeb_e\.gradle\caches\8.9\transforms\ff10b0409ee8c7e69bff4f7bf45afa47\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
@@ -56,8 +56,8 @@ MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\robeb_e
 	xmlns:android
 		ADDED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml:2:11-69
 application
-ADDED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml:5:5-22:19
-INJECTED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml:5:5-22:19
+ADDED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml:5:5-26:19
+INJECTED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml:5:5-26:19
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\robeb_e\.gradle\caches\8.9\transforms\2307ebd5e8fe4224f8cfc6a2de1ff5e6\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\robeb_e\.gradle\caches\8.9\transforms\2307ebd5e8fe4224f8cfc6a2de1ff5e6\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\robeb_e\.gradle\caches\8.9\transforms\139e9fd8327dcd941f91416a5db399a8\transformed\constraintlayout-2.2.1\AndroidManifest.xml:7:5-20
@@ -106,6 +106,12 @@ category#android.intent.category.LAUNCHER
 ADDED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml:18:17-77
 	android:name
 		ADDED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml:18:27-74
+activity#com.loginandroid.EcommerceActivity
+ADDED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml:22:9-24:39
+	android:exported
+		ADDED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml:24:13-36
+	android:name
+		ADDED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml:23:13-46
 uses-sdk
 INJECTED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\AndroidManifest.xml

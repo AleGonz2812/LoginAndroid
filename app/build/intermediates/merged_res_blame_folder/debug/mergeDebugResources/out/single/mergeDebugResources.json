@@ -4,6 +4,14 @@
         "source": "com.loginandroid.app-main-34:/drawable/ic_lock.xml"
     },
     {
+        "merged": "com.loginandroid.app-debug-32:/drawable_product_card_background.xml.flat",
+        "source": "com.loginandroid.app-main-34:/drawable/product_card_background.xml"
+    },
+    {
+        "merged": "com.loginandroid.app-debug-32:/layout_activity_ecommerce.xml.flat",
+        "source": "com.loginandroid.app-main-34:/layout/activity_ecommerce.xml"
+    },
+    {
         "merged": "com.loginandroid.app-debug-32:/drawable_ic_person.xml.flat",
         "source": "com.loginandroid.app-main-34:/drawable/ic_person.xml"
     },

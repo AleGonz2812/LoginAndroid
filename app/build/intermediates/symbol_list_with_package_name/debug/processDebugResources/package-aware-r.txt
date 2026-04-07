@@ -2105,6 +2105,8 @@ color primary_text_default_material_dark
 color primary_text_default_material_light
 color primary_text_disabled_material_dark
 color primary_text_disabled_material_light
+color purple_200
+color purple_500
 color ripple_material_dark
 color ripple_material_light
 color secondary_text_default_material_dark
@@ -3111,6 +3113,7 @@ drawable notification_template_icon_bg
 drawable notification_template_icon_low_bg
 drawable notification_tile_bg
 drawable notify_panel_notification_icon_bg
+drawable product_card_background
 drawable test_level_drawable
 drawable tooltip_frame_dark
 drawable tooltip_frame_light
@@ -3351,6 +3354,9 @@ id inward
 id italic
 id item_touch_helper_previous_elevation
 id ivLogo
+id ivProduct1
+id ivProduct2
+id ivProduct3
 id jumpToEnd
 id jumpToStart
 id labeled
@@ -3601,6 +3607,15 @@ id transition_position
 id transition_scene_layoutid_cache
 id transition_transform
 id triangle
+id tvProduct1Name
+id tvProduct1Price
+id tvProduct2Name
+id tvProduct2Price
+id tvProduct3Name
+id tvProduct3Price
+id tvProductsTitle
+id tvUserEmail
+id tvWelcome
 id unchecked
 id uniform
 id unlabeled
@@ -3739,6 +3754,7 @@ layout abc_search_dropdown_item_icons_2line
 layout abc_search_view
 layout abc_select_dialog_material
 layout abc_tooltip
+layout activity_ecommerce
 layout activity_login
 layout custom_dialog
 layout design_bottom_navigation_item
@@ -3987,6 +4003,16 @@ string path_password_eye
 string path_password_eye_mask_strike_through
 string path_password_eye_mask_visible
 string path_password_strike_through
+string product_1_description
+string product_1_name
+string product_1_price
+string product_2_description
+string product_2_name
+string product_2_price
+string product_3_description
+string product_3_name
+string product_3_price
+string products_title
 string search_menu_title
 string searchbar_scrolling_view_behavior
 string searchview_clear_text_content_description
@@ -3994,6 +4020,7 @@ string searchview_navigation_content_description
 string side_sheet_accessibility_pane_title
 string side_sheet_behavior
 string status_bar_notification_info_overflow
+string welcome_message
 style AlertDialog_AppCompat
 style AlertDialog_AppCompat_Light
 style Animation_AppCompat_Dialog

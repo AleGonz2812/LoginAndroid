@@ -1,5 +1,6 @@
 package com.loginandroid
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
@@ -28,6 +29,10 @@ class LoginActivity : AppCompatActivity() {
         btnLogin.setOnClickListener {
             if (validateFields()) {
                 Toast.makeText(this, getString(R.string.login_success), Toast.LENGTH_SHORT).show()
+                val intent = Intent(this, EcommerceActivity::class.java)
+                intent.putExtra("USER_EMAIL", etLogin.text.toString())
+                startActivity(intent)
+                finish()
             }
         }
     }

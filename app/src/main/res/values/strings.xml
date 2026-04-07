@@ -7,5 +7,16 @@
     <string name="error_empty_login">Introduce tu usuario o email</string>
     <string name="error_empty_password">Introduce tu contraseña</string>
     <string name="login_success">Inicio de sesión correcto</string>
+    <string name="welcome_message">Bienvenido, %s</string>
+    <string name="products_title">Productos Disponibles</string>
+    <string name="product_1_name">Producto Premium</string>
+    <string name="product_1_price">$99.99</string>
+    <string name="product_1_description">Imagen del Producto 1</string>
+    <string name="product_2_name">Producto Estándar</string>
+    <string name="product_2_price">$49.99</string>
+    <string name="product_2_description">Imagen del Producto 2</string>
+    <string name="product_3_name">Producto Básico</string>
+    <string name="product_3_price">$29.99</string>
+    <string name="product_3_description">Imagen del Producto 3</string>
 </resources>
 
