@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.loginandroid.app-mergeReleaseResources-30:/values-v34/values-v34.xml",
+            "outputFile": "com.loginandroid.app-mergeReleaseResources-46:/values-v34/values-v34.xml",
             "map": [
                 {
                     "source": "C:\\Users\\robeb_e\\.gradle\\caches\\8.9\\transforms\\2307ebd5e8fe4224f8cfc6a2de1ff5e6\\transformed\\material-1.12.0\\res\\values-v34\\values-v34.xml",

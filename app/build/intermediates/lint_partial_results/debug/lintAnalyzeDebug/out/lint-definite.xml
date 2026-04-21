@@ -81,6 +81,66 @@
     </incident>
 
     <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.fragment:fragment-ktx than 1.6.2 is available: 1.8.9">
+        <fix-replace
+            description="Change to 1.8.9"
+            family="Update versions"
+            oldString="1.6.2"
+            replacement="1.8.9"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="43"
+            column="20"
+            startOffset="1024"
+            endLine="43"
+            endColumn="58"
+            endOffset="1062"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.navigation:navigation-fragment-ktx than 2.7.5 is available: 2.9.7">
+        <fix-replace
+            description="Change to 2.9.7"
+            family="Update versions"
+            oldString="2.7.5"
+            replacement="2.9.7"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="44"
+            column="20"
+            startOffset="1083"
+            endLine="44"
+            endColumn="71"
+            endOffset="1134"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.navigation:navigation-ui-ktx than 2.7.5 is available: 2.9.7">
+        <fix-replace
+            description="Change to 2.9.7"
+            family="Update versions"
+            oldString="2.7.5"
+            replacement="2.9.7"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="45"
+            column="20"
+            startOffset="1155"
+            endLine="45"
+            endColumn="65"
+            endOffset="1200"/>
+    </incident>
+
+    <incident
         id="Overdraw"
         severity="warning"
         message="Possible overdraw: Root element paints background `@color/white` with a theme that also paints a background (inferred theme is `@style/Theme.LoginAndroid`)">
@@ -109,6 +169,34 @@
     </incident>
 
     <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@android:color/white` with a theme that also paints a background (inferred theme is `@style/Theme.LoginAndroid`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_contact_detail.xml"
+            line="6"
+            column="5"
+            startOffset="237"
+            endLine="6"
+            endColumn="46"
+            endOffset="278"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@android:color/white` with a theme that also paints a background (inferred theme is `@style/Theme.LoginAndroid`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_contact_list.xml"
+            line="6"
+            column="5"
+            startOffset="237"
+            endLine="6"
+            endColumn="46"
+            endOffset="278"/>
+    </incident>
+
+    <incident
         id="HardcodedText"
         severity="warning"
         message="Hardcoded string &quot;email@example.com&quot;, should use `@string` resource">
@@ -120,6 +208,132 @@
             endLine="29"
             endColumn="41"
             endOffset="1093"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Ver Contactos&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_ecommerce.xml"
+            line="186"
+            column="9"
+            startOffset="7739"
+            endLine="186"
+            endColumn="51"
+            endOffset="7781"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Ver Contactos (Fragments)&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_login.xml"
+            line="86"
+            column="9"
+            startOffset="3642"
+            endLine="86"
+            endColumn="49"
+            endOffset="3682"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Información del Contacto:&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_contact_detail.xml"
+            line="11"
+            column="9"
+            startOffset="397"
+            endLine="11"
+            endColumn="49"
+            endOffset="437"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Selecciona un contacto&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_contact_detail.xml"
+            line="23"
+            column="9"
+            startOffset="820"
+            endLine="23"
+            endColumn="46"
+            endOffset="857"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Nombre:&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_contact_detail.xml"
+            line="40"
+            column="17"
+            startOffset="1415"
+            endLine="40"
+            endColumn="39"
+            endOffset="1437"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Apellidos:&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_contact_detail.xml"
+            line="57"
+            column="17"
+            startOffset="2120"
+            endLine="57"
+            endColumn="42"
+            endOffset="2145"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Teléfono:&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_contact_detail.xml"
+            line="73"
+            column="17"
+            startOffset="2784"
+            endLine="73"
+            endColumn="41"
+            endOffset="2808"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Dirección:&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_contact_detail.xml"
+            line="89"
+            column="17"
+            startOffset="3444"
+            endLine="89"
+            endColumn="42"
+            endOffset="3469"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Lista de Contactos:&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_contact_list.xml"
+            line="11"
+            column="9"
+            startOffset="397"
+            endLine="11"
+            endColumn="43"
+            endOffset="431"/>
     </incident>
 
 </incidents>

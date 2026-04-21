@@ -29,6 +29,15 @@ C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build.gr
 C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build.gradle.kts:41: Warning: A newer version of com.google.android.material:material than 1.12.0 is available: 1.13.0 [GradleDependency]
     implementation("com.google.android.material:material:1.12.0")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build.gradle.kts:43: Warning: A newer version of androidx.fragment:fragment-ktx than 1.6.2 is available: 1.8.9 [GradleDependency]
+    implementation("androidx.fragment:fragment-ktx:1.6.2")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build.gradle.kts:44: Warning: A newer version of androidx.navigation:navigation-fragment-ktx than 2.7.5 is available: 2.9.7 [GradleDependency]
+    implementation("androidx.navigation:navigation-fragment-ktx:2.7.5")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build.gradle.kts:45: Warning: A newer version of androidx.navigation:navigation-ui-ktx than 2.7.5 is available: 2.9.7 [GradleDependency]
+    implementation("androidx.navigation:navigation-ui-ktx:2.7.5")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
    Explanation for issues of type "GradleDependency":
    This detector looks for usages of libraries where the version you are using
@@ -43,6 +52,12 @@ C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main
 C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\activity_login.xml:8: Warning: Possible overdraw: Root element paints background @color/white with a theme that also paints a background (inferred theme is @style/Theme.LoginAndroid) [Overdraw]
     android:background="@color/white"
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\fragment_contact_detail.xml:6: Warning: Possible overdraw: Root element paints background @android:color/white with a theme that also paints a background (inferred theme is @style/Theme.LoginAndroid) [Overdraw]
+    android:background="@android:color/white">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\fragment_contact_list.xml:6: Warning: Possible overdraw: Root element paints background @android:color/white with a theme that also paints a background (inferred theme is @style/Theme.LoginAndroid) [Overdraw]
+    android:background="@android:color/white">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
    Explanation for issues of type "Overdraw":
    If you set a background drawable on a root view, then you should use a
@@ -86,6 +101,33 @@ C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main
 C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\activity_ecommerce.xml:29: Warning: Hardcoded string "email@example.com", should use @string resource [HardcodedText]
         android:text="email@example.com"
         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\activity_ecommerce.xml:186: Warning: Hardcoded string "Ver Contactos", should use @string resource [HardcodedText]
+        android:contentDescription="Ver Contactos"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\activity_login.xml:86: Warning: Hardcoded string "Ver Contactos (Fragments)", should use @string resource [HardcodedText]
+        android:text="Ver Contactos (Fragments)"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\fragment_contact_detail.xml:11: Warning: Hardcoded string "Información del Contacto:", should use @string resource [HardcodedText]
+        android:text="Información del Contacto:"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\fragment_contact_detail.xml:23: Warning: Hardcoded string "Selecciona un contacto", should use @string resource [HardcodedText]
+        android:text="Selecciona un contacto"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\fragment_contact_detail.xml:40: Warning: Hardcoded string "Nombre:", should use @string resource [HardcodedText]
+                android:text="Nombre:"
+                ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\fragment_contact_detail.xml:57: Warning: Hardcoded string "Apellidos:", should use @string resource [HardcodedText]
+                android:text="Apellidos:"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\fragment_contact_detail.xml:73: Warning: Hardcoded string "Teléfono:", should use @string resource [HardcodedText]
+                android:text="Teléfono:"
+                ~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\fragment_contact_detail.xml:89: Warning: Hardcoded string "Dirección:", should use @string resource [HardcodedText]
+                android:text="Dirección:"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\fragment_contact_list.xml:11: Warning: Hardcoded string "Lista de Contactos:", should use @string resource [HardcodedText]
+        android:text="Lista de Contactos:"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
    Explanation for issues of type "HardcodedText":
    Hardcoding text attributes directly in layout files is bad for several
@@ -101,4 +143,4 @@ C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main
    There are quickfixes to automatically extract this hardcoded string into a
    resource lookup.
 
-0 errors, 8 warnings
+0 errors, 22 warnings

@@ -1,9 +1,11 @@
 package com.loginandroid
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.ImageView
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
+import com.google.android.material.floatingactionbutton.FloatingActionButton
 
 class EcommerceActivity : AppCompatActivity() {
 
@@ -15,6 +17,7 @@ class EcommerceActivity : AppCompatActivity() {
     private lateinit var tvProduct1Name: TextView
     private lateinit var tvProduct2Name: TextView
     private lateinit var tvProduct3Name: TextView
+    private lateinit var fabContacts: FloatingActionButton
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -28,10 +31,16 @@ class EcommerceActivity : AppCompatActivity() {
         tvProduct1Name = findViewById(R.id.tvProduct1Name)
         tvProduct2Name = findViewById(R.id.tvProduct2Name)
         tvProduct3Name = findViewById(R.id.tvProduct3Name)
+        fabContacts = findViewById(R.id.fabContacts)
 
         val userEmail = intent.getStringExtra("USER_EMAIL") ?: "Usuario"
         tvWelcome.text = getString(R.string.welcome_message, userEmail)
         tvUserEmail.text = userEmail
+
+        fabContacts.setOnClickListener {
+            val intent = Intent(this, ContactsActivity::class.java)
+            startActivity(intent)
+        }
     }
 }
 

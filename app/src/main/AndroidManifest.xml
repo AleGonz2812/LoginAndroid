@@ -23,6 +23,10 @@
             android:name=".EcommerceActivity"
             android:exported="true" />
 
+        <activity
+            android:name=".ContactsActivity"
+            android:exported="true" />
+
     </application>
 
 </manifest>

@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.loginandroid.app-mergeDebugResources-30:/values-h550dp-port-v13/values-h550dp-port-v13.xml",
+            "outputFile": "com.loginandroid.app-mergeDebugResources-46:/values-h550dp-port-v13/values-h550dp-port-v13.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\robeb_e\\.gradle\\caches\\8.9\\transforms\\2307ebd5e8fe4224f8cfc6a2de1ff5e6\\transformed\\material-1.12.0\\res\\values-h550dp-port-v13\\values-h550dp-port-v13.xml",
+                    "source": "C:\\Users\\robeb_e\\.gradle\\caches\\8.13\\transforms\\0fd9e7e99486e9029a03028bb6560583\\transformed\\material-1.12.0\\res\\values-h550dp-port-v13\\values-h550dp-port-v13.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

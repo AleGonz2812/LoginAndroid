@@ -15,6 +15,7 @@ class LoginActivity : AppCompatActivity() {
     private lateinit var etLogin: TextInputEditText
     private lateinit var etPassword: TextInputEditText
     private lateinit var btnLogin: MaterialButton
+    private lateinit var btnContacts: MaterialButton
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -25,6 +26,7 @@ class LoginActivity : AppCompatActivity() {
         etLogin = findViewById(R.id.etLogin)
         etPassword = findViewById(R.id.etPassword)
         btnLogin = findViewById(R.id.btnLogin)
+        btnContacts = findViewById(R.id.btnContacts)
 
         btnLogin.setOnClickListener {
             if (validateFields()) {
@@ -34,6 +36,11 @@ class LoginActivity : AppCompatActivity() {
                 startActivity(intent)
                 finish()
             }
+        }
+
+        btnContacts.setOnClickListener {
+            val intent = Intent(this, ContactsActivity::class.java)
+            startActivity(intent)
         }
     }
 

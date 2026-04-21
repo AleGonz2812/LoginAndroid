@@ -3,6 +3,9 @@
     <map id="UnsafeIntentLaunch">
             <map id="unprotected">
                 <entry
+                    name="com.loginandroid.ContactsActivity"
+                    boolean="true"/>
+                <entry
                     name="com.loginandroid.EcommerceActivity"
                     boolean="true"/>
                 <entry
@@ -21,7 +24,7 @@
             endOffset="256"/>
         <entry
             name="model"
-            string="color[white(U),purple_200(U),black(U),purple_500(U),primary(U),primary_dark(U),accent(U),grey_light(D)],drawable[ic_logo(U),ic_lock(U),ic_person(U),product_card_background(U)],id[tvWelcome(U),tvUserEmail(U),tvProductsTitle(U),ivProduct1(U),tvProduct1Name(U),tvProduct1Price(D),ivProduct2(U),tvProduct2Name(U),tvProduct2Price(D),ivProduct3(U),tvProduct3Name(U),tvProduct3Price(D),ivLogo(U),tilLogin(U),etLogin(U),tilPassword(U),etPassword(U),btnLogin(U)],layout[activity_ecommerce(U),activity_login(U)],string[app_name(U),welcome_message(U),products_title(U),product_1_description(U),product_1_name(U),product_1_price(U),product_2_description(U),product_2_name(U),product_2_price(U),product_3_description(U),product_3_name(U),product_3_price(U),logo_description(U),hint_login(U),hint_password(U),btn_login(U),error_empty_login(U),error_empty_password(U),login_success(U)],style[Theme_LoginAndroid(U),Widget_MaterialComponents_TextInputLayout_OutlinedBox(R),Theme_Material3_Light_NoActionBar(R)];b^0^1,1e^0^21^2^3^c^22^d^e^b^1^23^8^24^25^26^27^28^29^2a^2b,1f^0^2c^8^19^2d^18^a^34^2e^9^2f^1b,33^35^4^5^6;;;"/>
+            string="color[white(U),purple_200(U),black(U),purple_500(U),primary(U),primary_dark(U),accent(U),grey_light(D)],drawable[ic_logo(U),ic_lock(U),ic_person(U),product_card_background(U)],id[fragmentContainerList(U),fragmentContainerDetail(U),tvWelcome(U),tvUserEmail(U),tvProductsTitle(U),ivProduct1(U),tvProduct1Name(U),tvProduct1Price(D),ivProduct2(U),tvProduct2Name(U),tvProduct2Price(D),ivProduct3(U),tvProduct3Name(U),tvProduct3Price(D),fabContacts(U),ivLogo(U),tilLogin(U),etLogin(U),tilPassword(U),etPassword(U),btnLogin(U),btnContacts(U),tvNoSelection(U),tvContactName(U),tvContactLastName(U),tvContactPhone(U),tvContactAddress(U),lvContacts(U)],layout[activity_contacts(U),activity_ecommerce(U),activity_login(U),fragment_contact_detail(U),fragment_contact_list(U)],string[app_name(U),welcome_message(U),products_title(U),product_1_description(U),product_1_name(U),product_1_price(U),product_2_description(U),product_2_name(U),product_2_price(U),product_3_description(U),product_3_name(U),product_3_price(U),logo_description(U),hint_login(U),hint_password(U),btn_login(U),error_empty_login(U),error_empty_password(U),login_success(U)],style[Theme_LoginAndroid(U),Widget_MaterialComponents_TextInputLayout_OutlinedBox(R),Widget_MaterialComponents_Button_OutlinedButton(R),Theme_Material3_Light_NoActionBar(R)];b^0^1,29^0^2e^2^3^e^2f^f^10^b^1^30^8^31^32^33^34^35^36^37^38^a,2a^0^39^8^1c^3a^1b^a^41^3b^9^3c^1e^20^42,40^43^4^5^6;;;"/>
     </map>
 
 </incidents>
