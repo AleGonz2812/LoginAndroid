@@ -1,46 +1,46 @@
 [
     {
-        "merged": "C:\\Users\\robeb_e\\.gradle\\daemon\\8.9\\com.loginandroid.app-release-48:\\drawable_product_card_background.xml.flat",
-        "source": "C:\\Users\\robeb_e\\.gradle\\daemon\\8.9\\com.loginandroid.app-main-49:\\drawable\\product_card_background.xml"
-    },
-    {
         "merged": "com.loginandroid.app-release-48:/layout_activity_ecommerce.xml.flat",
         "source": "com.loginandroid.app-main-49:/layout/activity_ecommerce.xml"
     },
     {
-        "merged": "C:\\Users\\robeb_e\\.gradle\\daemon\\8.9\\com.loginandroid.app-release-48:\\drawable_ic_logo.xml.flat",
-        "source": "C:\\Users\\robeb_e\\.gradle\\daemon\\8.9\\com.loginandroid.app-main-49:\\drawable\\ic_logo.xml"
+        "merged": "com.loginandroid.app-release-48:/drawable_product_card_background.xml.flat",
+        "source": "com.loginandroid.app-main-49:/drawable/product_card_background.xml"
     },
     {
-        "merged": "C:\\Users\\robeb_e\\.gradle\\daemon\\8.9\\com.loginandroid.app-release-48:\\layout_activity_ecommerce.xml.flat",
-        "source": "C:\\Users\\robeb_e\\.gradle\\daemon\\8.9\\com.loginandroid.app-main-49:\\layout\\activity_ecommerce.xml"
+        "merged": "com.loginandroid.app-release-48:/layout_fragment_contact_list.xml.flat",
+        "source": "com.loginandroid.app-main-49:/layout/fragment_contact_list.xml"
     },
     {
-        "merged": "C:\\Users\\robeb_e\\.gradle\\daemon\\8.9\\com.loginandroid.app-release-48:\\layout_activity_contacts.xml.flat",
-        "source": "C:\\Users\\robeb_e\\.gradle\\daemon\\8.9\\com.loginandroid.app-main-49:\\layout\\activity_contacts.xml"
+        "merged": "com.loginandroid.app-release-48:/layout_activity_contacts.xml.flat",
+        "source": "com.loginandroid.app-main-49:/layout/activity_contacts.xml"
     },
     {
-        "merged": "C:\\Users\\robeb_e\\.gradle\\daemon\\8.9\\com.loginandroid.app-release-48:\\layout_activity_login.xml.flat",
-        "source": "C:\\Users\\robeb_e\\.gradle\\daemon\\8.9\\com.loginandroid.app-main-49:\\layout\\activity_login.xml"
+        "merged": "com.loginandroid.app-release-48:/drawable_ic_logo.xml.flat",
+        "source": "com.loginandroid.app-main-49:/drawable/ic_logo.xml"
     },
     {
-        "merged": "C:\\Users\\robeb_e\\.gradle\\daemon\\8.9\\com.loginandroid.app-release-48:\\layout_fragment_contact_detail.xml.flat",
-        "source": "C:\\Users\\robeb_e\\.gradle\\daemon\\8.9\\com.loginandroid.app-main-49:\\layout\\fragment_contact_detail.xml"
+        "merged": "com.loginandroid.app-release-48:/drawable_ic_person.xml.flat",
+        "source": "com.loginandroid.app-main-49:/drawable/ic_person.xml"
     },
     {
-        "merged": "C:\\Users\\robeb_e\\.gradle\\daemon\\8.9\\com.loginandroid.app-release-48:\\drawable_ic_lock.xml.flat",
-        "source": "C:\\Users\\robeb_e\\.gradle\\daemon\\8.9\\com.loginandroid.app-main-49:\\drawable\\ic_lock.xml"
+        "merged": "com.loginandroid.app-release-48:/layout_fragment_contact_detail.xml.flat",
+        "source": "com.loginandroid.app-main-49:/layout/fragment_contact_detail.xml"
     },
     {
         "merged": "com.loginandroid.app-release-48:/layout_activity_login.xml.flat",
         "source": "com.loginandroid.app-main-49:/layout/activity_login.xml"
     },
     {
-        "merged": "C:\\Users\\robeb_e\\.gradle\\daemon\\8.9\\com.loginandroid.app-release-48:\\drawable_ic_person.xml.flat",
-        "source": "C:\\Users\\robeb_e\\.gradle\\daemon\\8.9\\com.loginandroid.app-main-49:\\drawable\\ic_person.xml"
+        "merged": "com.loginandroid.app-release-48:/drawable_ic_lock.xml.flat",
+        "source": "com.loginandroid.app-main-49:/drawable/ic_lock.xml"
     },
     {
-        "merged": "C:\\Users\\robeb_e\\.gradle\\daemon\\8.9\\com.loginandroid.app-release-48:\\layout_fragment_contact_list.xml.flat",
-        "source": "C:\\Users\\robeb_e\\.gradle\\daemon\\8.9\\com.loginandroid.app-main-49:\\layout\\fragment_contact_list.xml"
+        "merged": "com.loginandroid.app-release-48:/layout_activity_product_detail.xml.flat",
+        "source": "com.loginandroid.app-main-49:/layout/activity_product_detail.xml"
+    },
+    {
+        "merged": "com.loginandroid.app-release-48:/layout-land_activity_product_detail.xml.flat",
+        "source": "com.loginandroid.app-main-49:/layout-land/activity_product_detail.xml"
     }
 ]

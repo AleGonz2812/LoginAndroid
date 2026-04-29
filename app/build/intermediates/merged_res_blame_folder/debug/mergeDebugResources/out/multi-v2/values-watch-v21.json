@@ -4,7 +4,7 @@
             "outputFile": "com.loginandroid.app-mergeDebugResources-46:/values-watch-v21/values-watch-v21.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\robeb_e\\.gradle\\caches\\8.13\\transforms\\0b8c05f44c5a1a03a518be97924c4f06\\transformed\\appcompat-1.7.0\\res\\values-watch-v21\\values-watch-v21.xml",
+                    "source": "C:\\Users\\robeb_e\\.gradle\\caches\\9.3.1\\transforms\\362c1c6b6a4d7106feeb1cffe406e176\\workspace\\transformed\\appcompat-1.7.0\\res\\values-watch-v21\\values-watch-v21.xml",
                     "from": {
                         "startLines": "2,6,10",
                         "startColumns": "4,4,4",

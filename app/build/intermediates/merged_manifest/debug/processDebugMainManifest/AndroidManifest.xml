@@ -40,6 +40,9 @@
         <activity
             android:name="com.loginandroid.ContactsActivity"
             android:exported="true" />
+        <activity
+            android:name="com.loginandroid.ProductDetailActivity"
+            android:exported="true" />
 
         <provider
             android:name="androidx.startup.InitializationProvider"

@@ -7,8 +7,7 @@
     mergedManifest="build\intermediates\merged_manifest\debug\processDebugMainManifest\AndroidManifest.xml"
     manifestMergeReport="build\outputs\logs\manifest-merger-debug-report.txt"
     partialResultsDir="build\intermediates\android_test_lint_partial_results\debug\lintAnalyzeDebugAndroidTest\out">
-  <buildFeatures
-      namespacing="REQUIRED"/>
+  <buildFeatures/>
   <sourceProviders>
   </sourceProviders>
   <testSourceProviders>
@@ -17,6 +16,7 @@
         javaDirectories="src\androidTest\java;src\androidTestDebug\java;src\androidTest\kotlin;src\androidTestDebug\kotlin"
         resDirectories="src\androidTest\res;src\androidTestDebug\res"
         assetsDirectories="src\androidTest\assets;src\androidTestDebug\assets"
+        keepRulesDirectories="src\androidTest\keepRules;src\androidTestDebug\keepRules"
         androidTest="true"/>
   </testSourceProviders>
   <testFixturesSourceProviders>
@@ -25,6 +25,6 @@
       type="INSTRUMENTATION_TEST"
       applicationId="com.loginandroid.test"
       generatedResourceFolders="build\generated\res\resValues\androidTest\debug"
-      desugaredMethodsFiles="C:\Users\robeb_e\.gradle\caches\8.9\transforms\3686a25d3500f11d57d6ffb8f7549128\transformed\D8BackportedDesugaredMethods.txt">
+      desugaredMethodsFiles="C:\Users\robeb_e\.gradle\caches\9.3.1\transforms\455d1960cd76c6a09b4eba43b084d77a\workspace\transformed\D8BackportedDesugaredMethods.txt">
   </artifact>
 </variant>

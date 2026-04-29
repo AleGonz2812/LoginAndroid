@@ -18,5 +18,9 @@
     <string name="product_3_name">Producto Básico</string>
     <string name="product_3_price">$29.99</string>
     <string name="product_3_description">Imagen del Producto 3</string>
-</resources>
 
+    <!-- Product Detail -->
+    <string name="label_description">Descripción</string>
+    <string name="btn_buy_now">Comprar Ahora</string>
+    <string name="product_added_cart">Producto %1$s añadido al carrito</string>
+</resources>

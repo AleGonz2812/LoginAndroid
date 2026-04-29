@@ -4,7 +4,7 @@
             "outputFile": "com.loginandroid.app-mergeReleaseResources-46:/values-ldrtl-v17/values-ldrtl-v17.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\robeb_e\\.gradle\\caches\\8.9\\transforms\\2307ebd5e8fe4224f8cfc6a2de1ff5e6\\transformed\\material-1.12.0\\res\\values-ldrtl-v17\\values-ldrtl-v17.xml",
+                    "source": "C:\\Users\\robeb_e\\.gradle\\caches\\9.3.1\\transforms\\61c8d1ed5d4816f7b262073c00daf8d4\\workspace\\transformed\\material-1.12.0\\res\\values-ldrtl-v17\\values-ldrtl-v17.xml",
                     "from": {
                         "startLines": "2,3",
                         "startColumns": "4,4",

@@ -6,9 +6,8 @@
     debuggable="true"
     mergedManifest="build\intermediates\merged_manifest\debug\processDebugMainManifest\AndroidManifest.xml"
     partialResultsDir="build\intermediates\unit_test_lint_partial_results\debug\lintAnalyzeDebugUnitTest\out"
-    desugaredMethodsFiles="C:\Users\robeb_e\.gradle\caches\8.9\transforms\3686a25d3500f11d57d6ffb8f7549128\transformed\D8BackportedDesugaredMethods.txt">
-  <buildFeatures
-      namespacing="REQUIRED"/>
+    desugaredMethodsFiles="C:\Users\robeb_e\.gradle\caches\9.3.1\transforms\455d1960cd76c6a09b4eba43b084d77a\workspace\transformed\D8BackportedDesugaredMethods.txt">
+  <buildFeatures/>
   <sourceProviders>
   </sourceProviders>
   <testSourceProviders>
@@ -16,6 +15,7 @@
         manifests="src\test\AndroidManifest.xml"
         javaDirectories="src\test\java;src\testDebug\java;src\test\kotlin;src\testDebug\kotlin"
         assetsDirectories="src\test\assets;src\testDebug\assets"
+        keepRulesDirectories="src\test\keepRules;src\testDebug\keepRules"
         unitTest="true"/>
   </testSourceProviders>
   <testFixturesSourceProviders>

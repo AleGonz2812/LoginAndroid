@@ -37,6 +37,25 @@ class EcommerceActivity : AppCompatActivity() {
         tvWelcome.text = getString(R.string.welcome_message, userEmail)
         tvUserEmail.text = userEmail
 
+        // Listeners para los productos
+        ivProduct1.setOnClickListener {
+            val intent = Intent(this, ProductDetailActivity::class.java)
+            intent.putExtra("PRODUCT_ID", 1)
+            startActivity(intent)
+        }
+
+        ivProduct2.setOnClickListener {
+            val intent = Intent(this, ProductDetailActivity::class.java)
+            intent.putExtra("PRODUCT_ID", 2)
+            startActivity(intent)
+        }
+
+        ivProduct3.setOnClickListener {
+            val intent = Intent(this, ProductDetailActivity::class.java)
+            intent.putExtra("PRODUCT_ID", 3)
+            startActivity(intent)
+        }
+
         fabContacts.setOnClickListener {
             val intent = Intent(this, ContactsActivity::class.java)
             startActivity(intent)

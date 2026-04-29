@@ -3265,6 +3265,7 @@ id bounce
 id bounceBoth
 id bounceEnd
 id bounceStart
+id btnBuy
 id btnContacts
 id btnLogin
 id buttonPanel
@@ -3405,6 +3406,7 @@ id inward
 id italic
 id item_touch_helper_previous_elevation
 id ivLogo
+id ivProduct
 id ivProduct1
 id ivProduct2
 id ivProduct3
@@ -3615,6 +3617,7 @@ id stretch
 id submenuarrow
 id submit_area
 id supportScrollUp
+id svContent
 id tabMode
 id tag_accessibility_actions
 id tag_accessibility_clickable_spans
@@ -3670,13 +3673,16 @@ id tvContactAddress
 id tvContactLastName
 id tvContactName
 id tvContactPhone
+id tvDescription
 id tvNoSelection
+id tvPrice
 id tvProduct1Name
 id tvProduct1Price
 id tvProduct2Name
 id tvProduct2Price
 id tvProduct3Name
 id tvProduct3Price
+id tvProductName
 id tvProductsTitle
 id tvUserEmail
 id tvWelcome
@@ -3822,6 +3828,7 @@ layout abc_tooltip
 layout activity_contacts
 layout activity_ecommerce
 layout activity_login
+layout activity_product_detail
 layout custom_dialog
 layout design_bottom_navigation_item
 layout design_bottom_sheet_dialog

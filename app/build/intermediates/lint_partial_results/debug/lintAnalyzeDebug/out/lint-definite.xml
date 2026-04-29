@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<incidents format="6" by="lint 8.7.3" type="incidents">
+<incidents format="6" by="lint 9.1.1" type="incidents">
 
     <incident
         id="OldTargetApi"
@@ -18,6 +18,25 @@
             endLine="13"
             endColumn="23"
             endOffset="257"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of `compileSdk` than 35 is available: 36">
+        <fix-replace
+            description="Set compileSdk to 36"
+            oldString="35"
+            replacement="36"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="8"
+            column="5"
+            startOffset="135"
+            endLine="8"
+            endColumn="20"
+            endOffset="150"/>
     </incident>
 
     <incident
@@ -103,12 +122,12 @@
     <incident
         id="GradleDependency"
         severity="warning"
-        message="A newer version of androidx.navigation:navigation-fragment-ktx than 2.7.5 is available: 2.9.7">
+        message="A newer version of androidx.navigation:navigation-fragment-ktx than 2.7.5 is available: 2.9.8">
         <fix-replace
-            description="Change to 2.9.7"
+            description="Change to 2.9.8"
             family="Update versions"
             oldString="2.7.5"
-            replacement="2.9.7"
+            replacement="2.9.8"
             priority="0"/>
         <location
             file="${:app*projectDir}/build.gradle.kts"
@@ -123,12 +142,12 @@
     <incident
         id="GradleDependency"
         severity="warning"
-        message="A newer version of androidx.navigation:navigation-ui-ktx than 2.7.5 is available: 2.9.7">
+        message="A newer version of androidx.navigation:navigation-ui-ktx than 2.7.5 is available: 2.9.8">
         <fix-replace
-            description="Change to 2.9.7"
+            description="Change to 2.9.8"
             family="Update versions"
             oldString="2.7.5"
-            replacement="2.9.7"
+            replacement="2.9.8"
             priority="0"/>
         <location
             file="${:app*projectDir}/build.gradle.kts"
@@ -171,6 +190,34 @@
     <incident
         id="Overdraw"
         severity="warning"
+        message="Possible overdraw: Root element paints background `@color/white` with a theme that also paints a background (inferred theme is `@style/Theme.LoginAndroid`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout-land/activity_product_detail.xml"
+            line="7"
+            column="5"
+            startOffset="347"
+            endLine="7"
+            endColumn="38"
+            endOffset="380"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/white` with a theme that also paints a background (inferred theme is `@style/Theme.LoginAndroid`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_product_detail.xml"
+            line="7"
+            column="5"
+            startOffset="308"
+            endLine="7"
+            endColumn="38"
+            endOffset="341"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
         message="Possible overdraw: Root element paints background `@android:color/white` with a theme that also paints a background (inferred theme is `@style/Theme.LoginAndroid`)">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_contact_detail.xml"
@@ -194,6 +241,34 @@
             endLine="6"
             endColumn="46"
             endOffset="278"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/loginandroid/ProductDetailActivity.kt"
+            line="35"
+            column="24"
+            startOffset="1203"
+            endLine="35"
+            endColumn="58"
+            endOffset="1237"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/loginandroid/ProductDetailActivity.kt"
+            line="35"
+            column="29"
+            startOffset="1208"
+            endLine="35"
+            endColumn="33"
+            endOffset="1212"/>
     </incident>
 
     <incident
@@ -236,6 +311,118 @@
             endLine="86"
             endColumn="49"
             endOffset="3682"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Nombre del Producto&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_product_detail.xml"
+            line="31"
+            column="13"
+            startOffset="1169"
+            endLine="31"
+            endColumn="47"
+            endOffset="1203"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;$99.99&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_product_detail.xml"
+            line="41"
+            column="13"
+            startOffset="1544"
+            endLine="41"
+            endColumn="34"
+            endOffset="1565"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Nombre del Producto&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout-land/activity_product_detail.xml"
+            line="46"
+            column="17"
+            startOffset="1884"
+            endLine="46"
+            endColumn="51"
+            endOffset="1918"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Descripción del producto&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_product_detail.xml"
+            line="52"
+            column="13"
+            startOffset="1948"
+            endLine="52"
+            endColumn="52"
+            endOffset="1987"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;$99.99&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout-land/activity_product_detail.xml"
+            line="57"
+            column="17"
+            startOffset="2325"
+            endLine="57"
+            endColumn="38"
+            endOffset="2346"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Comprar&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_product_detail.xml"
+            line="64"
+            column="13"
+            startOffset="2409"
+            endLine="64"
+            endColumn="35"
+            endOffset="2431"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Descripción del producto&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout-land/activity_product_detail.xml"
+            line="68"
+            column="17"
+            startOffset="2769"
+            endLine="68"
+            endColumn="56"
+            endOffset="2808"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Comprar&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout-land/activity_product_detail.xml"
+            line="79"
+            column="17"
+            startOffset="3222"
+            endLine="79"
+            endColumn="39"
+            endOffset="3244"/>
     </incident>
 
     <incident

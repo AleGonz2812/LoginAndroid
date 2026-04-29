@@ -3,14 +3,14 @@ C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build.gr
         ~~~~~~~~~~~~~~
 
    Explanation for issues of type "OldTargetApi":
-   When your application runs on a version of Android that is more recent than
-   your targetSdkVersion specifies that it has been tested with, various
+   When your application or sdk runs on a version of Android that is more
+   recent than your targetSdk specifies that it has been tested with, various
    compatibility modes kick in. This ensures that your application continues
-   to work, but it may look out of place. For example, if the targetSdkVersion
-   is less than 14, your app may get an option button in the UI.
+   to work, but it may look out of place. For example, if the targetSdk is
+   less than 14, your app may get an option button in the UI.
 
-   To fix this issue, set the targetSdkVersion to the highest available value.
-   Then test your app to make sure everything works correctly. You may want to
+   To fix this issue, set the targetSdk to the highest available value. Then
+   test your app to make sure everything works correctly. You may want to
    consult the compatibility notes to see what changes apply to each version
    you are adding support for:
    https://developer.android.com/reference/android/os/Build.VERSION_CODES.html
@@ -20,6 +20,9 @@ C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build.gr
 
    https://developer.android.com/distribute/best-practices/develop/target-sdk.html
 
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build.gradle.kts:8: Warning: A newer version of compileSdk than 35 is available: 36 [GradleDependency]
+    compileSdk = 35
+    ~~~~~~~~~~~~~~~
 C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build.gradle.kts:39: Warning: A newer version of androidx.core:core-ktx than 1.15.0 is available: 1.18.0 [GradleDependency]
     implementation("androidx.core:core-ktx:1.15.0")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -32,10 +35,10 @@ C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build.gr
 C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build.gradle.kts:43: Warning: A newer version of androidx.fragment:fragment-ktx than 1.6.2 is available: 1.8.9 [GradleDependency]
     implementation("androidx.fragment:fragment-ktx:1.6.2")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build.gradle.kts:44: Warning: A newer version of androidx.navigation:navigation-fragment-ktx than 2.7.5 is available: 2.9.7 [GradleDependency]
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build.gradle.kts:44: Warning: A newer version of androidx.navigation:navigation-fragment-ktx than 2.7.5 is available: 2.9.8 [GradleDependency]
     implementation("androidx.navigation:navigation-fragment-ktx:2.7.5")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build.gradle.kts:45: Warning: A newer version of androidx.navigation:navigation-ui-ktx than 2.7.5 is available: 2.9.7 [GradleDependency]
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\build.gradle.kts:45: Warning: A newer version of androidx.navigation:navigation-ui-ktx than 2.7.5 is available: 2.9.8 [GradleDependency]
     implementation("androidx.navigation:navigation-ui-ktx:2.7.5")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -50,6 +53,12 @@ C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main
     android:background="@color/white"
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\activity_login.xml:8: Warning: Possible overdraw: Root element paints background @color/white with a theme that also paints a background (inferred theme is @style/Theme.LoginAndroid) [Overdraw]
+    android:background="@color/white"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout-land\activity_product_detail.xml:7: Warning: Possible overdraw: Root element paints background @color/white with a theme that also paints a background (inferred theme is @style/Theme.LoginAndroid) [Overdraw]
+    android:background="@color/white"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\activity_product_detail.xml:7: Warning: Possible overdraw: Root element paints background @color/white with a theme that also paints a background (inferred theme is @style/Theme.LoginAndroid) [Overdraw]
     android:background="@color/white"
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\fragment_contact_detail.xml:6: Warning: Possible overdraw: Root element paints background @android:color/white with a theme that also paints a background (inferred theme is @style/Theme.LoginAndroid) [Overdraw]
@@ -98,6 +107,45 @@ C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main
    lint.unused-resources.exclude-tests =true.
    ,
 
+   Available options:
+
+   **skip-libraries** (default is true):
+   Whether the unused resource check should skip reporting unused resources in libraries.
+
+   Many libraries will declare resources that are part of the library surface; other modules depending on the library will also reference the resources. To avoid reporting all these resources as unused (in the context of a library), the unused resource check normally skips reporting unused resources in libraries. Instead, run the unused resource check on the consuming app module (along with `checkDependencies=true`).
+
+   However, there are cases where you want to check that all the resources declared in a library are used; in that case, you can disable the skip option.
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UnusedResources">
+           <option name="skip-libraries" value="true" />
+       </issue>
+   </lint>
+   ```
+
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\java\com\loginandroid\ProductDetailActivity.kt:35: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        tvPrice.text = "$${"%.2f".format(product.price)}"
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\java\com\loginandroid\ProductDetailActivity.kt:35: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        tvPrice.text = "$${"%.2f".format(product.price)}"
+                            ~~~~
+
+   Explanation for issues of type "SetTextI18n":
+   When calling TextView#setText
+   * Never call Number#toString() to format numbers; it will not handle
+   fraction separators and locale-specific digits properly. Consider using
+   String#format with proper format specifications (%d or %f) instead.
+   * Do not pass a string literal (e.g. "Hello") to display text. Hardcoded
+   text can not be properly translated to other languages. Consider using
+   Android resource strings instead.
+   * Do not build messages by concatenating text chunks. Such messages can not
+   be properly translated.
+
+   https://developer.android.com/guide/topics/resources/localization.html
+
 C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\activity_ecommerce.xml:29: Warning: Hardcoded string "email@example.com", should use @string resource [HardcodedText]
         android:text="email@example.com"
         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -107,6 +155,30 @@ C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main
 C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\activity_login.xml:86: Warning: Hardcoded string "Ver Contactos (Fragments)", should use @string resource [HardcodedText]
         android:text="Ver Contactos (Fragments)"
         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\activity_product_detail.xml:31: Warning: Hardcoded string "Nombre del Producto", should use @string resource [HardcodedText]
+            android:text="Nombre del Producto"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\activity_product_detail.xml:41: Warning: Hardcoded string "$99.99", should use @string resource [HardcodedText]
+            android:text="$99.99"
+            ~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout-land\activity_product_detail.xml:46: Warning: Hardcoded string "Nombre del Producto", should use @string resource [HardcodedText]
+                android:text="Nombre del Producto"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\activity_product_detail.xml:52: Warning: Hardcoded string "Descripción del producto", should use @string resource [HardcodedText]
+            android:text="Descripción del producto"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout-land\activity_product_detail.xml:57: Warning: Hardcoded string "$99.99", should use @string resource [HardcodedText]
+                android:text="$99.99"
+                ~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\activity_product_detail.xml:64: Warning: Hardcoded string "Comprar", should use @string resource [HardcodedText]
+            android:text="Comprar"
+            ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout-land\activity_product_detail.xml:68: Warning: Hardcoded string "Descripción del producto", should use @string resource [HardcodedText]
+                android:text="Descripción del producto"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout-land\activity_product_detail.xml:79: Warning: Hardcoded string "Comprar", should use @string resource [HardcodedText]
+                android:text="Comprar"
+                ~~~~~~~~~~~~~~~~~~~~~~
 C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main\res\layout\fragment_contact_detail.xml:11: Warning: Hardcoded string "Información del Contacto:", should use @string resource [HardcodedText]
         android:text="Información del Contacto:"
         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -143,4 +215,4 @@ C:\Users\robeb_e\Desktop\ILERNA 2º AÑO\AndroidStudio\LoginAndroid\app\src\main
    There are quickfixes to automatically extract this hardcoded string into a
    resource lookup.
 
-0 errors, 22 warnings
+0 errors, 35 warnings

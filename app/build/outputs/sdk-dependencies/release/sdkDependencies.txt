@@ -5,10 +5,10 @@ library {
   maven_library {
     groupId: "org.jetbrains.kotlin"
     artifactId: "kotlin-stdlib"
-    version: "2.0.21"
+    version: "2.2.10"
   }
   digests {
-    sha256: "\363\034\305?\020Z~H\300\223h;\275T7V\035\0223\222\005\023wKG\b\005d\033\355\274\t"
+    sha256: "\234g\314y\357\326\271![I\322\2440\217_43Ssv\307\310\216\211\275\326r\233\320\226\346\032"
   }
   repo_index {
     value: 1
@@ -57,7 +57,7 @@ library {
   maven_library {
     groupId: "org.jetbrains.kotlin"
     artifactId: "kotlin-stdlib-common"
-    version: "2.0.21"
+    version: "2.2.10"
   }
   repo_index {
     value: 1
@@ -1080,8 +1080,8 @@ library_dependencies {
 library_dependencies {
   library_index: 23
   library_dep_index: 20
-  library_dep_index: 21
   library_dep_index: 22
+  library_dep_index: 21
 }
 library_dependencies {
   library_index: 24

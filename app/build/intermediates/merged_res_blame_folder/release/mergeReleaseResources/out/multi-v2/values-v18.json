@@ -4,7 +4,7 @@
             "outputFile": "com.loginandroid.app-mergeReleaseResources-46:/values-v18/values-v18.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\robeb_e\\.gradle\\caches\\8.9\\transforms\\8c14a7230b7af2ef5507958dc97d22e3\\transformed\\appcompat-1.7.0\\res\\values-v18\\values-v18.xml",
+                    "source": "C:\\Users\\robeb_e\\.gradle\\caches\\9.3.1\\transforms\\362c1c6b6a4d7106feeb1cffe406e176\\workspace\\transformed\\appcompat-1.7.0\\res\\values-v18\\values-v18.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
